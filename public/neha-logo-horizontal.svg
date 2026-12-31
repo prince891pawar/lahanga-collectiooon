@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" role="img" aria-labelledby="title">
+  <title id="title">Neha Lehenga Collection</title>
+  <g fill="none" stroke="#C5A059" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.4" d="M46 8c-20 6-34 23-34 43 0 18 14 32 34 36 20-4 34-18 34-36C80 31 66 14 46 8Z"/>
+    <path fill="#650D24" stroke-width="1.5" d="M36 25h20l7 10-8 34H37l-8-34z"/>
+    <path stroke-width="1.2" d="M39 25l-2 12 9 6 9-6-2-12M46 43v24M35 51l22 5M32 61l28 6"/>
+    <path fill="#C5A059" stroke="none" d="M38 18h16l5 7-7 3H40l-7-3z"/>
+    <path fill="#C5A059" stroke="none" d="m46 9 2.5 6 6.5.8-5 4.3 1.5 6-5.5-3.1-5.5 3.1 1.5-6-5-4.3 6.5-.8z"/>
+    <path stroke-width="1" d="M4 49h9m67 0h9M46 4v5m0 79v4"/>
+  </g>
+  <text x="105" y="50" fill="#650D24" font-family="Georgia, 'Times New Roman', serif" font-size="41" letter-spacing="4">NEHA</text>
+  <path d="M106 61h274" stroke="#C5A059" stroke-width="1"/>
+  <text x="107" y="81" fill="#292421" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3.2">LEHENGA COLLECTION</text>
+</svg>

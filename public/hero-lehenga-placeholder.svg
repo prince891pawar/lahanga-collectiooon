@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Replaceable bridal lehenga photograph placeholder</title>
+  <desc id="desc">An original illustrated burgundy bridal lehenga displayed beneath a heritage palace arch. Replace with an approved bridal fashion photograph.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eadac3"/><stop offset="1" stop-color="#b58c67"/></linearGradient>
+    <linearGradient id="skirt" x2="0" y2="1"><stop stop-color="#8b1535"/><stop offset="1" stop-color="#4c071c"/></linearGradient>
+    <pattern id="brocade" width="50" height="55" patternUnits="userSpaceOnUse"><path d="M25 5 39 28 25 50 11 28Z" fill="none" stroke="#d8b66c" stroke-width="2"/><circle cx="25" cy="28" r="4" fill="#ead3a0"/><path d="M2 8q8 8 0 16m46-16q-8 8 0 16" fill="none" stroke="#c99b51" stroke-width="1.5"/></pattern>
+  </defs>
+  <rect width="900" height="1125" fill="url(#wall)"/>
+  <path d="M84 1125V515C84 267 236 94 450 94s366 173 366 421v610h-68V516c0-203-118-350-298-350S152 313 152 516v609Z" fill="#f4ead9" stroke="#a98251" stroke-width="8"/>
+  <path d="M176 1125V533c0-174 100-294 274-294s274 120 274 294v592Z" fill="#dbc3a2" opacity=".45"/>
+  <path d="M185 1125h530M222 1030h456M255 932h390" stroke="#a98251" stroke-width="5" opacity=".65"/>
+  <ellipse cx="450" cy="1040" rx="268" ry="42" fill="#4d2b2c" opacity=".18"/>
+  <path d="M417 266h66l24 69-13 63h-88l-13-63Z" fill="#8b1535" stroke="#d8b66c" stroke-width="5"/>
+  <path d="M402 291q48 25 96 0M407 332h86M405 367h90" fill="none" stroke="#e7cd8e" stroke-width="5"/>
+  <path d="M404 386h92l-18 82-28 33-28-33Z" fill="#78102d" stroke="#d8b66c" stroke-width="5"/>
+  <path d="M450 495C397 493 299 525 247 604l-65 521h536l-65-521c-52-79-150-111-203-109Z" fill="url(#skirt)" stroke="#dbb867" stroke-width="8"/>
+  <path d="M450 500C397 498 299 530 247 609l-65 516h536l-65-516c-52-79-150-111-203-109Z" fill="url(#brocade)" opacity=".95"/>
+  <path d="M282 632q168 64 336 0M252 818q198 74 396 0M220 1015q230 72 460 0" fill="none" stroke="#edcf82" stroke-width="8" opacity=".9"/>
+  <path d="M411 285 307 358l31 54 78-46M489 285l104 73-31 54-78-46" fill="#76102d" stroke="#d8b66c" stroke-width="5"/>
+  <path d="M408 370q42 27 84 0l-12 30h-60Z" fill="#d4b978"/>
+  <circle cx="450" cy="260" r="38" fill="#b9785a"/>
+  <path d="M410 259q4-55 40-55t40 55q-40-25-80 0" fill="#34211f"/>
+  <path d="M386 250q64-52 128 0" fill="none" stroke="#d7b65f" stroke-width="5"/>
+  <rect x="194" y="1034" width="512" height="54" rx="2" fill="#fff9f0" opacity=".96"/>
+  <text x="450" y="1067" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" letter-spacing="3" fill="#650d24">REPLACE WITH APPROVED BRIDAL PHOTO</text>
+</svg>
